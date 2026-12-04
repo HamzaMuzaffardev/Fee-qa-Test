@@ -24,14 +24,14 @@
         "slider_item_YipJd4": {
           "type": "slider_item",
           "settings": {
-            "image": "shopify://shop_images/1_11.png",
-            "image_mobile": "shopify://shop_images/1_11.png",
+            "image": "shopify://shop_images/fee-glow-orne-hero-desktop-v2.jpg",
+            "image_mobile": "shopify://shop_images/fee-glow-orne-hero-mobile.jpg",
             "overlay_opacity": 0,
             "slider_effect": "effect_fadeinup",
             "subheading": "",
-            "heading": "Fee: Where Every Piece Tells a Story",
-            "description": "<p>Dantel and Velora Collection by Fee is Officially out! Shop NOW only from FEE</p>",
-            "first_button_label": "Shop now",
+            "heading": "",
+            "description": "",
+            "first_button_label": "",
             "first_button_link": "shopify://collections/all",
             "first_button_style": false,
             "second_button_label": "",
@@ -101,6 +101,84 @@
     "multi_content_xqCWkw": {
       "type": "multi-content",
       "blocks": {
+        "image_with_text_overlay_EMtgDK": {
+          "type": "image_with_text_overlay",
+          "settings": {
+            "color_scheme": "scheme-4faf0e4d-27f4-4d02-bc51-617383bab1a9",
+            "content_width": "33.3333%",
+            "vertical_align": "center",
+            "image": "shopify://shop_images/fee-tile-glow.jpg",
+            "mobile_image": "shopify://shop_images/fee-tile-glow.jpg",
+            "image_behavior": "none",
+            "image_link": "shopify://collections/glow",
+            "image_overlay_opacity": 0,
+            "custom_svg": "",
+            "subheading": "",
+            "heading": "GLOW",
+            "description": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "first_button_type": "primary",
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_type": "primary",
+            "content_alignment": "center",
+            "content_position": "bottom-center",
+            "content_padding_block": 25,
+            "content_padding_inline": 10,
+            "content_below_image": false,
+            "custom_svg_spacing_bottom": 10,
+            "subheading_font_size": 12,
+            "subheading_font_weight": "subheading_weight",
+            "subheading_spacing_bottom": 10,
+            "heading_font_size": 24,
+            "heading_font_weight": "heading_weight",
+            "heading_uppercase": false,
+            "heading_spacing_bottom": 10,
+            "des_font_size": 14,
+            "des_font_weight": "body_weight",
+            "des_spacing_bottom": 10
+          }
+        },
+        "image_with_text_overlay_f3mdXh": {
+          "type": "image_with_text_overlay",
+          "settings": {
+            "color_scheme": "scheme-4faf0e4d-27f4-4d02-bc51-617383bab1a9",
+            "content_width": "33.3333%",
+            "vertical_align": "center",
+            "image": "shopify://shop_images/fee-tile-orne.jpg",
+            "mobile_image": "shopify://shop_images/fee-tile-orne.jpg",
+            "image_behavior": "none",
+            "image_link": "shopify://collections/orne",
+            "image_overlay_opacity": 0,
+            "custom_svg": "",
+            "subheading": "",
+            "heading": "ORNE",
+            "description": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "first_button_type": "primary",
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_type": "primary",
+            "content_alignment": "center",
+            "content_position": "bottom-center",
+            "content_padding_block": 25,
+            "content_padding_inline": 10,
+            "content_below_image": false,
+            "custom_svg_spacing_bottom": 10,
+            "subheading_font_size": 12,
+            "subheading_font_weight": "subheading_weight",
+            "subheading_spacing_bottom": 10,
+            "heading_font_size": 24,
+            "heading_font_weight": "heading_weight",
+            "heading_uppercase": false,
+            "heading_spacing_bottom": 10,
+            "des_font_size": 14,
+            "des_font_weight": "body_weight",
+            "des_spacing_bottom": 10
+          }
+        },
         "image_with_text_overlay_PXR8kK": {
           "type": "image_with_text_overlay",
           "settings": {
@@ -139,8 +217,34 @@
             "des_font_weight": "body_weight",
             "des_spacing_bottom": 10
           }
-        },
-        "image_with_text_overlay_EMtgDK": {
+        }
+      },
+      "block_order": [
+        "image_with_text_overlay_EMtgDK",
+        "image_with_text_overlay_f3mdXh",
+        "image_with_text_overlay_PXR8kK"
+      ],
+      "name": "t:sections.multi_content.name",
+      "settings": {
+        "section_width": "fluid_container",
+        "heading": "",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "column_gap": 15,
+        "content_background_color": "",
+        "equal_height_adjustment": false,
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 1,
+        "padding_top": 80,
+        "padding_bottom": 0,
+        "reset_spacing": true
+      }
+    },
+    "multi_content_LfYkpe": {
+      "type": "multi-content",
+      "blocks": {
+        "image_with_text_overlay_tXDMKh": {
           "type": "image_with_text_overlay",
           "settings": {
             "color_scheme": "scheme-4faf0e4d-27f4-4d02-bc51-617383bab1a9",
@@ -179,14 +283,14 @@
             "des_spacing_bottom": 10
           }
         },
-        "image_with_text_overlay_f3mdXh": {
+        "image_with_text_overlay_63cqrj": {
           "type": "image_with_text_overlay",
           "settings": {
             "color_scheme": "scheme-4faf0e4d-27f4-4d02-bc51-617383bab1a9",
             "content_width": "33.3333%",
             "vertical_align": "center",
             "image": "shopify://shop_images/4_a59ce136-e896-40bf-8eee-386328feb998.png",
-            "mobile_image": "shopify://shop_images/1_10.png",
+            "mobile_image": "shopify://shop_images/4_a59ce136-e896-40bf-8eee-386328feb998.png",
             "image_behavior": "none",
             "image_link": "shopify://collections/winter-collection",
             "image_overlay_opacity": 0,
@@ -217,33 +321,7 @@
             "des_font_weight": "body_weight",
             "des_spacing_bottom": 10
           }
-        }
-      },
-      "block_order": [
-        "image_with_text_overlay_PXR8kK",
-        "image_with_text_overlay_EMtgDK",
-        "image_with_text_overlay_f3mdXh"
-      ],
-      "name": "t:sections.multi_content.name",
-      "settings": {
-        "section_width": "fluid_container",
-        "heading": "",
-        "description": "",
-        "header_size": "medium",
-        "header_alignment": "center",
-        "column_gap": 15,
-        "content_background_color": "",
-        "equal_height_adjustment": false,
-        "carousel_on_mobile": false,
-        "items_per_row_mobile": 1,
-        "padding_top": 80,
-        "padding_bottom": 0,
-        "reset_spacing": true
-      }
-    },
-    "multi_content_LfYkpe": {
-      "type": "multi-content",
-      "blocks": {
+        },
         "image_with_text_overlay_4BTmqC": {
           "type": "image_with_text_overlay",
           "settings": {
@@ -282,90 +360,12 @@
             "des_font_weight": "body_weight",
             "des_spacing_bottom": 10
           }
-        },
-        "image_with_text_overlay_tXDMKh": {
-          "type": "image_with_text_overlay",
-          "settings": {
-            "color_scheme": "scheme-4faf0e4d-27f4-4d02-bc51-617383bab1a9",
-            "content_width": "33.3333%",
-            "vertical_align": "center",
-            "image": "shopify://shop_images/1_2.png",
-            "mobile_image": "shopify://shop_images/1_2_744ba389-8d10-4e93-bd0c-802e0a3fa177.png",
-            "image_behavior": "none",
-            "image_link": "shopify://collections/verse-1",
-            "image_overlay_opacity": 0,
-            "custom_svg": "",
-            "subheading": "",
-            "heading": "Verse 1",
-            "description": "",
-            "first_button_label": "",
-            "first_button_link": "",
-            "first_button_type": "primary",
-            "second_button_label": "",
-            "second_button_link": "",
-            "second_button_type": "primary",
-            "content_alignment": "center",
-            "content_position": "bottom-center",
-            "content_padding_block": 25,
-            "content_padding_inline": 10,
-            "content_below_image": false,
-            "custom_svg_spacing_bottom": 10,
-            "subheading_font_size": 12,
-            "subheading_font_weight": "subheading_weight",
-            "subheading_spacing_bottom": 10,
-            "heading_font_size": 24,
-            "heading_font_weight": "heading_weight",
-            "heading_uppercase": false,
-            "heading_spacing_bottom": 10,
-            "des_font_size": 14,
-            "des_font_weight": "body_weight",
-            "des_spacing_bottom": 10
-          }
-        },
-        "image_with_text_overlay_63cqrj": {
-          "type": "image_with_text_overlay",
-          "settings": {
-            "color_scheme": "scheme-4faf0e4d-27f4-4d02-bc51-617383bab1a9",
-            "content_width": "33.3333%",
-            "vertical_align": "center",
-            "image": "shopify://shop_images/2_2.png",
-            "mobile_image": "shopify://shop_images/2_2_6f6db3ab-bfb1-47b7-80d8-2ccd06fbe2d8.png",
-            "image_behavior": "none",
-            "image_link": "shopify://collections/ramadan",
-            "image_overlay_opacity": 0,
-            "custom_svg": "",
-            "subheading": "",
-            "heading": "Ramadan",
-            "description": "",
-            "first_button_label": "",
-            "first_button_link": "",
-            "first_button_type": "primary",
-            "second_button_label": "",
-            "second_button_link": "",
-            "second_button_type": "primary",
-            "content_alignment": "center",
-            "content_position": "bottom-center",
-            "content_padding_block": 25,
-            "content_padding_inline": 10,
-            "content_below_image": false,
-            "custom_svg_spacing_bottom": 10,
-            "subheading_font_size": 12,
-            "subheading_font_weight": "subheading_weight",
-            "subheading_spacing_bottom": 10,
-            "heading_font_size": 24,
-            "heading_font_weight": "heading_weight",
-            "heading_uppercase": false,
-            "heading_spacing_bottom": 10,
-            "des_font_size": 14,
-            "des_font_weight": "body_weight",
-            "des_spacing_bottom": 10
-          }
         }
       },
       "block_order": [
-        "image_with_text_overlay_4BTmqC",
         "image_with_text_overlay_tXDMKh",
-        "image_with_text_overlay_63cqrj"
+        "image_with_text_overlay_63cqrj",
+        "image_with_text_overlay_4BTmqC"
       ],
       "name": "t:sections.multi_content.name",
       "settings": {
@@ -666,17 +666,17 @@
             "color_scheme": "scheme-4faf0e4d-27f4-4d02-bc51-617383bab1a9",
             "content_width": "50%",
             "vertical_align": "center",
-            "image": "shopify://shop_images/3_9c7ade2e-fc95-402a-b84a-51bb61841a2d.png",
-            "mobile_image": "shopify://shop_images/1_1_1.png",
+            "image": "shopify://shop_images/fee-card-glow.jpg",
+            "mobile_image": "shopify://shop_images/fee-card-glow.jpg",
             "image_behavior": "none",
-            "image_link": "",
+            "image_link": "shopify://collections/glow",
             "image_overlay_opacity": 10,
             "custom_svg": "",
             "subheading": "",
-            "heading": "A Presence Noticed... Without Being Said",
-            "description": "<p>Evening designs reflecting the power of femininity and the calm of confidence.</p>",
+            "heading": "Glow That Speaks For Itself",
+            "description": "<p>Occasion abayas from the GLOW collection, from 650 QAR.</p>",
             "first_button_label": "Discover the Collection",
-            "first_button_link": "shopify://collections",
+            "first_button_link": "shopify://collections/glow",
             "first_button_type": "primary",
             "second_button_label": "",
             "second_button_link": "",
@@ -705,17 +705,17 @@
             "color_scheme": "scheme-4faf0e4d-27f4-4d02-bc51-617383bab1a9",
             "content_width": "50%",
             "vertical_align": "center",
-            "image": "shopify://shop_images/2_69bc7ad3-7d33-457a-9487-5a92f7bb0209.png",
-            "mobile_image": "shopify://shop_images/2_1_1.png",
+            "image": "shopify://shop_images/fee-card-orne.jpg",
+            "mobile_image": "shopify://shop_images/fee-card-orne.jpg",
             "image_behavior": "none",
-            "image_link": "",
+            "image_link": "shopify://collections/orne",
             "image_overlay_opacity": 10,
             "custom_svg": "",
             "subheading": "",
-            "heading": "Elegance That Accompanies You Every Day",
-            "description": "<p>Daily designs with a Fee touch — practical, sophisticated, and designed to last.</p>",
+            "heading": "Everyday Grace, Refined",
+            "description": "<p>ORNE: soft crepe, lace and quiet detail, from 500 QAR.</p>",
             "first_button_label": "Shop Now",
-            "first_button_link": "shopify://collections/all",
+            "first_button_link": "shopify://collections/orne",
             "first_button_type": "primary",
             "second_button_label": "",
             "second_button_link": "",
