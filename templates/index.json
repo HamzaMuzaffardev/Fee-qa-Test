@@ -24,21 +24,21 @@
         "slider_item_YipJd4": {
           "type": "slider_item",
           "settings": {
-            "image": "shopify://shop_images/fee-glow-orne-hero-desktop-v2.jpg",
-            "image_mobile": "shopify://shop_images/fee-glow-orne-hero-mobile.jpg",
+            "image": "shopify://shop_images/fee-winter2027-hero-desktop-clean.jpg",
+            "image_mobile": "shopify://shop_images/fee-winter2027-hero-mobile-clean.jpg",
             "overlay_opacity": 0,
             "slider_effect": "effect_fadeinup",
-            "subheading": "",
-            "heading": "",
-            "description": "",
-            "first_button_label": "",
+            "subheading": "GLOW · ORNE · WHISPER",
+            "heading": "WINTER 2027",
+            "description": "<p>عبايات شتوية للمناسبات ولكل يوم</p>",
+            "first_button_label": "تسوقي المجموعة",
             "first_button_link": "shopify://collections/all",
             "first_button_style": false,
             "second_button_label": "",
             "second_button_link": "",
             "second_button_style": false,
-            "content_alignment": "left",
-            "content_position": "middle-left",
+            "content_alignment": "right",
+            "content_position": "middle-right",
             "content_width": "container",
             "content_max_width": 47,
             "content_padding_block": 70,
@@ -46,7 +46,7 @@
             "show_content_background": false,
             "content_background": "#ffffff",
             "content_box_opacity": 100,
-            "content_alignment_mobile": "left"
+            "content_alignment_mobile": "right"
           }
         }
       },
