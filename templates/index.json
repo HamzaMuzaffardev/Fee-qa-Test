@@ -234,7 +234,7 @@
       "name": "t:sections.multi_content.name",
       "settings": {
         "section_width": "fluid_container",
-        "heading": "",
+        "heading": "Fee Collections",
         "description": "",
         "header_size": "medium",
         "header_alignment": "center",
@@ -791,11 +791,11 @@
         "image_with_text_overlay_4BKf6P"
       ],
       "custom_css": [
-        ".section__block-inner{border-radius:18px;overflow:hidden;transition:.4s;box-shadow:0 0 0 2px #c9a96e}",
-        ".section__block-inner:hover{transform:translateY(-8px)}",
-        ".overlay-bg:after{background:linear-gradient(0deg,#0f1a2be6,#0f1a2b00 60%)!important;opacity:1!important}",
-        "h2{font-family:Georgia,serif}",
-        ".btn-primary{--btn-bg-gradient:#c9a96e;color:#fff!important}"
+        ".section__block-inner {border-radius: 18px; overflow: hidden; transition: 0.4s; box-shadow: 0 0 0 2px #c9a96e;}",
+        ".section__block-inner:hover {transform: translateY(-8px);}",
+        ".overlay-bg:after {background: linear-gradient(0deg, #0f1a2be6, #0f1a2b00 60%) !important; opacity: 1 !important;}",
+        "h2 {font-family: Georgia, serif;}",
+        ".btn-primary {--btn-bg-gradient: #c9a96e; color: #fff !important;}"
       ],
       "name": "t:sections.multi_content.name",
       "settings": {
