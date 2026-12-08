@@ -477,7 +477,11 @@
   },
   "platform_customizations": {
     "custom_css": [
-      "a.product-item__name {font-weight: 400 !important;}"
+      "a.product-item__name {font-weight: 400 !important;}",
+      "html[lang=ar] *{letter-spacing:0!important}",
+      "html[lang=ar] h2{font-family:inherit!important}",
+      "html[lang=ar] [id*=slideshow_8KKtNU] .sec__content{justify-content:flex-start!important;text-align:right!important}",
+      "html[lang=ar] [id*=slideshow_8KKtNU] .sec__content *{text-align:right!important}"
     ]
   }
 }
