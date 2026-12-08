@@ -24,6 +24,7 @@
           "type": "collection",
           "settings": {
             "collection": "glow",
+            "collection_image": "shopify://shop_images/fee-card-glow.jpg",
             "collection_title": ""
           }
         },
@@ -31,6 +32,7 @@
           "type": "collection",
           "settings": {
             "collection": "orne",
+            "collection_image": "shopify://shop_images/fee-card-orne.jpg",
             "collection_title": ""
           }
         },
@@ -38,6 +40,7 @@
           "type": "collection",
           "settings": {
             "collection": "winter-whisper",
+            "collection_image": "shopify://shop_images/fee-card-whisper.jpg",
             "collection_title": ""
           }
         }
@@ -46,6 +49,11 @@
         "collection_7TACgf",
         "collection_DUCtkX",
         "collection_3GUKLe"
+      ],
+      "custom_css": [
+        "h2{font-size:22px!important;letter-spacing:.3em;color:#a88a55!important;font-family:Georgia,serif}",
+        ".collection-item__media{border-radius:18px;box-shadow:0 0 0 2px #c9a96e,0 14px 34px #0002}",
+        ".collection-item__name{background:#c9a96e!important;color:#fff!important;border:0!important;letter-spacing:.15em;text-transform:uppercase;padding:14px 34px!important}"
       ],
       "name": "t:sections.collection-list.name",
       "settings": {
@@ -57,7 +65,7 @@
         "header_size": "medium",
         "header_alignment": "center",
         "display_mode": "grid",
-        "image_ratio": "adapt",
+        "image_ratio": "portrait",
         "custom_ratio": "",
         "items_per_row": 3,
         "column_gap": 30,
@@ -81,7 +89,7 @@
         "reveal": false,
         "items_per_row_mobile": 1,
         "padding_top": 0,
-        "padding_bottom": 0,
+        "padding_bottom": 70,
         "reset_spacing": false
       }
     }
