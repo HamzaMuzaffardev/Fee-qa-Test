@@ -105,6 +105,9 @@
         "menu_collection_EkdGyG",
         "menu_promotion_rWzQL6"
       ],
+      "custom_css": [
+        "a[href$=winter-2027]>span{background:#c9a96e;color:#fff!important;padding:7px 18px;border-radius:999px;font-weight:600;letter-spacing:.04em;box-shadow:0 0 14px #c9a96e88}"
+      ],
       "settings": {
         "section_width": "stretch_width",
         "color_scheme": "scheme-f359b902-236c-4382-a8b3-688347284ff8",
