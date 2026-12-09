@@ -54,7 +54,8 @@
     "show_search_price": true,
     "show_message_when_remove": true,
     "action_after_add_cart": "open_drawer",
-    "free_shipping_minimum": "50",
+    "show_on_minicart_cart_page": false,
+    "free_shipping_minimum": "",
     "enable_cart_note": false,
     "enable_gift_wrap": false,
     "choose_gift_wrap_product": "",
@@ -478,10 +479,10 @@
   "platform_customizations": {
     "custom_css": [
       "a.product-item__name {font-weight: 400 !important;}",
-      "html[lang=ar] *{letter-spacing:0!important}",
-      "html[lang=ar] h2{font-family:inherit!important}",
-      "html[lang=ar] [id*=slideshow_8KKtNU] .sec__content{justify-content:flex-start!important;text-align:right!important}",
-      "html[lang=ar] [id*=slideshow_8KKtNU] .sec__content *{text-align:right!important}"
+      "html[lang=\"ar\"] * {letter-spacing: 0 !important;}",
+      "html[lang=\"ar\"] h2 {font-family: inherit !important;}",
+      "html[lang=\"ar\"] [id*=\"slideshow_8KKtNU\"] .sec__content {justify-content: flex-start !important; text-align: right !important;}",
+      "html[lang=\"ar\"] [id*=\"slideshow_8KKtNU\"] .sec__content * {text-align: right !important;}"
     ]
   }
 }
