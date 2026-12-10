@@ -28,7 +28,7 @@
             "image_mobile": "shopify://shop_images/fee-winter2027-hero-mobile-clean.jpg",
             "overlay_opacity": 0,
             "slider_effect": "effect_fadeinup",
-            "subheading": "GLOW · ORNE · WHISPER",
+            "subheading": "GLOW · ORNE · WHISPER · BLACK NEEDLE",
             "heading": "WINTER 2027",
             "description": "<p>Winter abayas for every occasion and every day</p>",
             "first_button_label": "Shop the Collection",
@@ -105,7 +105,7 @@
           "type": "image_with_text_overlay",
           "settings": {
             "color_scheme": "scheme-4faf0e4d-27f4-4d02-bc51-617383bab1a9",
-            "content_width": "33.3333%",
+            "content_width": "25%",
             "vertical_align": "center",
             "image": "shopify://shop_images/fee-tile-glow.jpg",
             "mobile_image": "shopify://shop_images/fee-tile-glow.jpg",
@@ -144,7 +144,7 @@
           "type": "image_with_text_overlay",
           "settings": {
             "color_scheme": "scheme-4faf0e4d-27f4-4d02-bc51-617383bab1a9",
-            "content_width": "33.3333%",
+            "content_width": "25%",
             "vertical_align": "center",
             "image": "shopify://shop_images/fee-tile-orne.jpg",
             "mobile_image": "shopify://shop_images/fee-tile-orne.jpg",
@@ -183,7 +183,7 @@
           "type": "image_with_text_overlay",
           "settings": {
             "color_scheme": "scheme-4faf0e4d-27f4-4d02-bc51-617383bab1a9",
-            "content_width": "33.3333%",
+            "content_width": "25%",
             "vertical_align": "center",
             "image": "shopify://shop_images/fee-tile-whisper.jpg",
             "mobile_image": "shopify://shop_images/fee-tile-whisper.jpg",
@@ -217,12 +217,52 @@
             "des_font_weight": "body_weight",
             "des_spacing_bottom": 10
           }
+        },
+        "image_with_text_overlay_BNtile": {
+          "type": "image_with_text_overlay",
+          "settings": {
+            "color_scheme": "scheme-4faf0e4d-27f4-4d02-bc51-617383bab1a9",
+            "content_width": "25%",
+            "vertical_align": "center",
+            "image": "shopify://shop_images/fee-tile-blackneedle.jpg",
+            "mobile_image": "shopify://shop_images/fee-tile-blackneedle.jpg",
+            "image_behavior": "zoom-in",
+            "image_link": "shopify://collections/black-needle",
+            "image_overlay_opacity": 0,
+            "custom_svg": "",
+            "subheading": "NEW",
+            "heading": "BLACK NEEDLE",
+            "description": "<p>WINTER 2027</p>",
+            "first_button_label": "",
+            "first_button_link": "",
+            "first_button_type": "primary",
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_type": "primary",
+            "content_alignment": "center",
+            "content_position": "bottom-center",
+            "content_padding_block": 25,
+            "content_padding_inline": 10,
+            "content_below_image": false,
+            "custom_svg_spacing_bottom": 10,
+            "subheading_font_size": 12,
+            "subheading_font_weight": "subheading_weight",
+            "subheading_spacing_bottom": 10,
+            "heading_font_size": 24,
+            "heading_font_weight": "heading_weight",
+            "heading_uppercase": false,
+            "heading_spacing_bottom": 10,
+            "des_font_size": 14,
+            "des_font_weight": "body_weight",
+            "des_spacing_bottom": 10
+          }
         }
       },
       "block_order": [
         "image_with_text_overlay_EMtgDK",
         "image_with_text_overlay_f3mdXh",
-        "image_with_text_overlay_PXR8kK"
+        "image_with_text_overlay_PXR8kK",
+        "image_with_text_overlay_BNtile"
       ],
       "custom_css": [
         ".sec__content-subheading {display: inline-block; background: #c9a96e; color: #fff !important; padding: 6px 18px; border-radius: 999px; font-size: 12px !important; letter-spacing: 0.25em; font-weight: 700; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);}",
@@ -671,7 +711,7 @@
           "type": "image_with_text_overlay",
           "settings": {
             "color_scheme": "scheme-4faf0e4d-27f4-4d02-bc51-617383bab1a9",
-            "content_width": "33.3333%",
+            "content_width": "50%",
             "vertical_align": "center",
             "image": "shopify://shop_images/fee-card-glow.jpg",
             "mobile_image": "shopify://shop_images/fee-card-glow.jpg",
@@ -710,7 +750,7 @@
           "type": "image_with_text_overlay",
           "settings": {
             "color_scheme": "scheme-4faf0e4d-27f4-4d02-bc51-617383bab1a9",
-            "content_width": "33.3333%",
+            "content_width": "50%",
             "vertical_align": "center",
             "image": "shopify://shop_images/fee-card-orne.jpg",
             "mobile_image": "shopify://shop_images/fee-card-orne.jpg",
@@ -749,7 +789,7 @@
           "type": "image_with_text_overlay",
           "settings": {
             "color_scheme": "scheme-4faf0e4d-27f4-4d02-bc51-617383bab1a9",
-            "content_width": "33.3333%",
+            "content_width": "50%",
             "vertical_align": "center",
             "image": "shopify://shop_images/fee-card-whisper.jpg",
             "mobile_image": "shopify://shop_images/fee-card-whisper.jpg",
@@ -783,12 +823,52 @@
             "des_font_weight": "body_weight",
             "des_spacing_bottom": 40
           }
+        },
+        "image_with_text_overlay_BNcard": {
+          "type": "image_with_text_overlay",
+          "settings": {
+            "color_scheme": "scheme-4faf0e4d-27f4-4d02-bc51-617383bab1a9",
+            "content_width": "50%",
+            "vertical_align": "center",
+            "image": "shopify://shop_images/fee-card-blackneedle.jpg",
+            "mobile_image": "shopify://shop_images/fee-card-blackneedle.jpg",
+            "image_behavior": "none",
+            "image_link": "shopify://collections/black-needle",
+            "image_overlay_opacity": 10,
+            "custom_svg": "",
+            "subheading": "BLACK NEEDLE",
+            "heading": "Lace on Black",
+            "description": "<p>Lace appliqué, satin lining and velvet details, from 690 QAR.</p>",
+            "first_button_label": "Shop Black Needle",
+            "first_button_link": "shopify://collections/black-needle",
+            "first_button_type": "primary",
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_type": "primary",
+            "content_alignment": "center",
+            "content_position": "bottom-center",
+            "content_padding_block": 30,
+            "content_padding_inline": 60,
+            "content_below_image": false,
+            "custom_svg_spacing_bottom": 10,
+            "subheading_font_size": 16,
+            "subheading_font_weight": "subheading_weight",
+            "subheading_spacing_bottom": 10,
+            "heading_font_size": 36,
+            "heading_font_weight": "heading_weight",
+            "heading_uppercase": false,
+            "heading_spacing_bottom": 20,
+            "des_font_size": 14,
+            "des_font_weight": "body_weight",
+            "des_spacing_bottom": 40
+          }
         }
       },
       "block_order": [
         "image_with_text_overlay_xhrWgg",
         "image_with_text_overlay_6g8Jik",
-        "image_with_text_overlay_4BKf6P"
+        "image_with_text_overlay_4BKf6P",
+        "image_with_text_overlay_BNcard"
       ],
       "custom_css": [
         ".section__block-inner {border-radius: 18px; overflow: hidden; transition: 0.4s; box-shadow: 0 0 0 2px #c9a96e;}",

@@ -43,12 +43,21 @@
             "collection_image": "shopify://shop_images/fee-card-whisper.jpg",
             "collection_title": ""
           }
+        },
+        "collection_BNeedl": {
+          "type": "collection",
+          "settings": {
+            "collection": "black-needle",
+            "collection_image": "shopify://shop_images/fee-card-blackneedle.jpg",
+            "collection_title": ""
+          }
         }
       },
       "block_order": [
         "collection_7TACgf",
         "collection_DUCtkX",
-        "collection_3GUKLe"
+        "collection_3GUKLe",
+        "collection_BNeedl"
       ],
       "custom_css": [
         "h2{font-size:22px!important;letter-spacing:.3em;color:#a88a55!important;font-family:Georgia,serif}",
@@ -59,7 +68,7 @@
       "settings": {
         "section_width": "fluid_container",
         "color_scheme": "",
-        "heading": "GLOW · ORNE · WHISPER",
+        "heading": "GLOW · ORNE · WHISPER · BLACK NEEDLE",
         "description": "",
         "show_view_all_button": false,
         "header_size": "medium",
@@ -67,7 +76,7 @@
         "display_mode": "grid",
         "image_ratio": "portrait",
         "custom_ratio": "",
-        "items_per_row": 3,
+        "items_per_row": 4,
         "column_gap": 30,
         "collection_information_position": "overlay_image",
         "design": "default",
