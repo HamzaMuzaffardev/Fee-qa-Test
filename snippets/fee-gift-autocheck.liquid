@@ -1,0 +1,13 @@
+<script>
+(function(){
+  if(!/[?&]gift=1\b/.test(location.search)) return;
+  var tries=0;
+  (function go(){
+    var t=document.querySelector('[data-send-gift-toggle]');
+    if(!t){ if(++tries<40) setTimeout(go,150); return; }
+    if(!t.checked){ t.checked=true; t.dispatchEvent(new Event('change',{bubbles:true})); t.dispatchEvent(new Event('input',{bubbles:true})); }
+    var w=t.closest('[data-send-gift-wrapper]')||t;
+    setTimeout(function(){ w.scrollIntoView({behavior:'smooth',block:'center'}); },400);
+  })();
+})();
+</script>

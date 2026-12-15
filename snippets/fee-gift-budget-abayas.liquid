@@ -34,7 +34,7 @@
     if(!items) return; var b=budget(); amtEl.textContent=money(b);
     var list=items.filter(function(p){return p.price<=b;}).sort(function(a,c){return c.price-a.price;});
     grid.innerHTML=list.slice(0,MAX).map(function(p){
-      return '<a class="fee-gb__c" href="/products/'+p.handle+'"><img loading="lazy" src="'+p.img+'" alt=""><div><div class="n">'+p.title.replace(/</g,'&lt;')+'</div><div class="p">'+money(p.price)+'</div></div></a>';
+      return '<a class="fee-gb__c" href="/products/'+p.handle+'?gift=1"><img loading="lazy" src="'+p.img+'" alt=""><div><div class="n">'+p.title.replace(/</g,'&lt;')+'</div><div class="p">'+money(p.price)+'</div></div></a>';
     }).join('');
     more.hidden=list.length<=MAX;
   }
