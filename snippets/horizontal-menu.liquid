@@ -451,6 +451,7 @@
               {%- endif -%}
             </li>
           {% endif %}
+          {%- if link.url contains 'winter-2027' -%}{%- render 'fee-gift-menu-item' -%}{%- endif -%}
         {%- endfor -%}
         {%- if recently_viewed -%}
           <li class="level0 hidden-1025">
@@ -1002,6 +1003,7 @@
               {%- endif -%}
             </li>
           {% endif %}
+          {%- if link.url contains 'winter-2027' -%}{%- render 'fee-gift-menu-item' -%}{%- endif -%}
         {%- endfor -%}
         {%- if recently_viewed -%}
           <li class="level0 hidden-1025">
