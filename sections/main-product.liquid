@@ -321,6 +321,7 @@
                   </live-view>
                 </div>
               {% endif %}
+              {%- if product.gift_card? -%}{%- render 'fee-gift-budget-abayas' -%}{%- endif -%}
               {%- render 'fee-intl-delivery' -%}
             {%- when 'variant_picker' -%}
               {% comment %} Variant picker {% endcomment %}

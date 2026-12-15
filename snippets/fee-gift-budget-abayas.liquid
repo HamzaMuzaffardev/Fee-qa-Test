@@ -1,0 +1,48 @@
+<div class="fee-gb" id="fee-gb" dir="rtl">
+  <div class="fee-gb__head">
+    <div class="fee-gb__or"><span>أو</span></div>
+    <p class="fee-gb__t">تعرفين ذوقها ومقاسها؟ اختاري لها عباية بنفس الميزانية</p>
+    <p class="fee-gb__s">Or pick an abaya within <b class="fee-gb__amt">QAR 500</b> — tick "Send this product as a gift" on its page</p>
+  </div>
+  <div class="fee-gb__grid"></div>
+  <a class="fee-gb__more" href="/collections/all" hidden>عرض المزيد · View more</a>
+</div>
+<style>
+.fee-gb{margin:22px 0 8px;font-family:inherit}
+.fee-gb__or{display:flex;align-items:center;gap:12px;color:#b08a4e;font-size:13px;margin-bottom:10px}
+.fee-gb__or:before,.fee-gb__or:after{content:"";flex:1;height:1px;background:#e8dcc4}
+.fee-gb__t{font:700 16px/1.5 Tahoma,Arial,sans-serif;margin:0 0 2px;text-align:center;color:#222;letter-spacing:normal}
+.fee-gb__s{font-size:12.5px;color:#7a6a4f;margin:0 0 14px;text-align:center;direction:ltr}
+.fee-gb__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.fee-gb__c{display:block;text-decoration:none;color:#222;background:#faf6ef;border-radius:8px;overflow:hidden;transition:transform .2s}
+.fee-gb__c:hover{transform:translateY(-2px)}
+.fee-gb__c img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;background:#eee}
+.fee-gb__c div{padding:6px 8px 8px;direction:ltr}
+.fee-gb__c .n{font-size:11.5px;line-height:1.3;height:30px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.fee-gb__c .p{font-size:12px;font-weight:600;color:#b08a4e;margin-top:3px}
+.fee-gb__more{display:block;text-align:center;margin-top:12px;font-size:13px;color:#222;text-decoration:underline}
+@media(max-width:749px){.fee-gb__grid{grid-template-columns:repeat(2,1fr)}}
+</style>
+<script>
+(function(){
+  var root=document.getElementById('fee-gb'); if(!root) return;
+  var grid=root.querySelector('.fee-gb__grid'), amtEl=root.querySelector('.fee-gb__amt'), more=root.querySelector('.fee-gb__more');
+  var items=null, MAX=9;
+  function budget(){var c=document.querySelector('input[name="Denominations"]:checked');return c?parseFloat(c.value.replace(/[^0-9.]/g,'')):500;}
+  function money(n){return 'QAR '+n.toLocaleString('en-US');}
+  function render(){
+    if(!items) return; var b=budget(); amtEl.textContent=money(b);
+    var list=items.filter(function(p){return p.price<=b;}).sort(function(a,c){return c.price-a.price;});
+    grid.innerHTML=list.slice(0,MAX).map(function(p){
+      return '<a class="fee-gb__c" href="/products/'+p.handle+'"><img loading="lazy" src="'+p.img+'" alt=""><div><div class="n">'+p.title.replace(/</g,'&lt;')+'</div><div class="p">'+money(p.price)+'</div></div></a>';
+    }).join('');
+    more.hidden=list.length<=MAX;
+  }
+  fetch('/collections/all/products.json?limit=250').then(function(r){return r.json();}).then(function(d){
+    items=d.products.filter(function(p){return !/gift|wrap/i.test(p.handle)&&p.images.length&&p.variants.some(function(v){return v.available;});})
+      .map(function(p){return{handle:p.handle,title:p.title,price:Math.min.apply(null,p.variants.map(function(v){return +v.price;})),img:p.images[0].src.replace(/(\.\w+)(\?|$)/,'_400x$1$2')};});
+    render();
+  });
+  document.addEventListener('change',function(e){if(e.target&&e.target.name==='Denominations') render();});
+})();
+</script>
