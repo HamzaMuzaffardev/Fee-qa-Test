@@ -17,7 +17,7 @@
         "announcement_intlship": {
           "type": "announcement",
           "settings": {
-            "text": "🌍 التوصيل متوفر خارج قطر | Delivery outside Qatar",
+            "text": "🌍 التوصيل داخل قطر وخارجها | Delivery in & outside Qatar",
             "countdown_deadline": ""
           }
         },
