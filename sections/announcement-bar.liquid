@@ -94,7 +94,7 @@
                   <div
                     class="announcement__bar-message mx-auto flex-nowrap flex{% if section_st.icon_between_item != 'none' %} gap{% endif %} content-center whitespace-nowrap"
                   >
-                    <span class="grow">{{ block_st.text }}</span>
+                    <span class="grow" style="letter-spacing:normal;word-spacing:normal">{{ block_st.text }}</span>
                     {% if block_st.countdown_deadline != blank %}
                       <div
                         class="countdown-announcementBar ms-5 gap-5 flex align-center"
@@ -134,7 +134,7 @@
             {%- if block_st.text != blank -%}
               <div class="swiper-slide">
                 <div class="announcement__bar-message mx-auto flex-wrap px-20 flex justify-content-center">
-                  <span class="grow">{{ block_st.text }}</span>
+                  <span class="grow" style="letter-spacing:normal;word-spacing:normal">{{ block_st.text }}</span>
                   {% if block_st.countdown_deadline != blank %}
                     <div
                       class="countdown-announcementBar ms-5 gap-5 flex align-center"
@@ -164,7 +164,7 @@
           -%}
           {%- if block_st.text != blank -%}
             <div class="announcement__bar-message mx-auto flex-wrap flex justify-content-center">
-              <span class="grow">{{ block_st.text }}</span>
+              <span class="grow" style="letter-spacing:normal;word-spacing:normal">{{ block_st.text }}</span>
               {% if block_st.countdown_deadline != blank %}
                 <div
                   class="countdown-announcementBar ms-5 gap-5 flex align-center"
