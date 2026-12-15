@@ -957,6 +957,7 @@
                 {{ block_st.custom_liquid }}
               </div>
             {%- when 'custom_measurements' -%}
+              {%- unless product.gift_card? -%}
               {% comment %} Custom Measurements Form {% endcomment %}
               <div
                 class="product-detail__custom-measurements{% if enable_skeleton_loading %} skeleton-loading{% endif %}"
@@ -964,6 +965,7 @@
               >
                 {% render 'custom-measurements', product: product %}
               </div>
+              {%- endunless -%}
             {%- when 'more_colors' -%}
               {% comment %} More color {% endcomment %}
               {% if product.metafields.custom.more_colors != blank %}
