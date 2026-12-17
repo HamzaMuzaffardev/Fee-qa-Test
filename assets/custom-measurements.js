@@ -137,7 +137,7 @@ class CustomMeasurementsValidator {
       const row = input.closest('tr');
       
       // Just check if there's any value
-      if (!val || val === '') {
+      if (!val || val === '' || !this.lengthOk(input)) {
         allFilled = false;
         emptyCount++;
         input.classList.add('input-error');
@@ -156,6 +156,15 @@ class CustomMeasurementsValidator {
     }
 
     return { valid: allFilled, emptyCount };
+  }
+
+  lengthOk(input) {
+    if (input.dataset.measurementRole !== "length") return true;
+    const n = parseFloat(feeNormalizeNum(input.value));
+    const ok = !isNaN(n) && n >= 40 && n <= 72;
+    const warn = this.measurementsWrapper.querySelector("[data-fee-length-warn]");
+    if (warn) warn.hidden = ok || !String(input.value).trim();
+    return ok;
   }
 
   showError(count) {
@@ -460,3 +469,38 @@ if (document.readyState === 'loading') {
 document.addEventListener('shopify:section:load', () => {
   initCustomMeasurements();
 });
+
+/* Fee: normalize Arabic digits + quick length chips */
+function feeNormalizeNum(v) {
+  return String(v || '')
+    .replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x0660))
+    .replace(/[۰-۹]/g, (d) => String(d.charCodeAt(0) - 0x06F0))
+    .replace(/[٫,]/g, '.')
+    .replace(/[^0-9.]/g, '');
+}
+if (!document.documentElement.dataset.feeLengthBound) {
+  document.documentElement.dataset.feeLengthBound = 'true';
+  document.addEventListener('input', (e) => {
+    const t = e.target;
+    if (!(t instanceof HTMLInputElement) || !t.dataset.measurementRole) return;
+    const clean = feeNormalizeNum(t.value);
+    if (clean !== t.value) {
+      t.value = clean;
+      t.dispatchEvent(new Event('change', { bubbles: true }));
+    }
+    if (t.dataset.measurementRole === 'length') {
+      document.querySelectorAll('.fee-length-chip').forEach((c) => c.classList.toggle('is-active', c.dataset.feeLength === clean));
+    }
+  });
+  document.addEventListener('click', (e) => {
+    const chip = e.target instanceof Element ? e.target.closest('.fee-length-chip') : null;
+    if (!chip) return;
+    e.preventDefault();
+    const wrap = chip.closest('.custom-measurements-wrapper');
+    const input = wrap && wrap.querySelector('input[data-measurement-role="length"]');
+    if (!input) return;
+    input.value = chip.dataset.feeLength;
+    input.dispatchEvent(new Event('input', { bubbles: true }));
+    input.dispatchEvent(new Event('change', { bubbles: true }));
+  });
+}

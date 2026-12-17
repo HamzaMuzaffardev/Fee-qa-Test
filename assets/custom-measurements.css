@@ -332,3 +332,12 @@ td:before {
 }
 
 
+
+/* Fee: length helper */
+.custom-measurements-wrapper .fee-length-help { margin-top: 12px; }
+.custom-measurements-wrapper .fee-length-help__text { font-size: 13px; line-height: 1.6; margin: 0 0 8px; opacity: .8; }
+.custom-measurements-wrapper .fee-length-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.custom-measurements-wrapper .fee-length-chip { min-width: 42px; padding: 7px 10px; border: 1px solid #cfc8bd; border-radius: 20px; background: #fff; color: #1e1a17; font-size: 13px; cursor: pointer; line-height: 1; }
+.custom-measurements-wrapper .fee-length-chip.is-active { background: #1e1a17; border-color: #1e1a17; color: #fff; }
+.custom-measurements-wrapper .fee-length-help__warn { margin: 8px 0 0; font-size: 12.5px; line-height: 1.6; color: #a3542a; }
+.custom-measurements-wrapper .fee-length-help__ar { display: block; text-align: right; margin-top: 2px; }

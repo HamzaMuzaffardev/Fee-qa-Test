@@ -146,6 +146,14 @@
         </tr>
       </tbody>
     </table>
+    {% comment %} Fee: quick length picker + inches hint (Length stays required, same property name) {% endcomment %}
+    <div class="fee-length-help" data-fee-length-help>
+      <p class="fee-length-help__text">Length in inches. Most of our customers choose 54 to 57.<span class="fee-length-help__ar" dir="rtl" lang="ar">الطول بالإنش. أغلب عميلاتنا يخترن من ٥٤ إلى ٥٧</span></p>
+      <div class="fee-length-chips">
+        {%- for l in (52..59) -%}<button type="button" class="fee-length-chip" data-fee-length="{{ l }}">{{ l }}</button>{%- endfor -%}
+      </div>
+      <p class="fee-length-help__warn" data-fee-length-warn hidden>Please write the length in inches, not cm (for example 54 in = 137 cm).<span class="fee-length-help__ar" dir="rtl" lang="ar">يرجى كتابة الطول بالإنش وليس بالسنتيمتر (مثال: ٥٤ إنش = ١٣٧ سم)</span></p>
+    </div>
     
     <div class="measurements-error">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
