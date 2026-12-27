@@ -32,6 +32,26 @@
     })();
   </script>
 {%- endif -%}
+    {%- comment -%} Fee: product cards open the product page so length is always chosen (27 Dec 2026) {%- endcomment -%}
+    <style>.product-detail__custom-measurements{margin-bottom:20px}</style>
+    <script>
+      document.addEventListener('click', function (e) {
+        var t = e.target instanceof Element ? e.target.closest('select-option[data-url], button-quickview[data-url], .product-item__product-form button[type="submit"]') : null;
+        if (!t) return;
+        var u = t.getAttribute('data-url');
+        if (!u) {
+          var c = t.closest('.product-item');
+          var a = c && c.querySelector('a[href*="/products/"]');
+          u = a && a.getAttribute('href');
+        }
+        u = (u || '').split('?')[0];
+        if (u.indexOf('/products/') === -1) return;
+        e.preventDefault();
+        e.stopPropagation();
+        e.stopImmediatePropagation();
+        window.location.href = u;
+      }, true);
+    </script>
     {%- if settings.favicon != blank -%}
       <link rel="icon" type="image/png" sizes="48x48" href="{{ settings.favicon | image_url: width: 48, height: 48 }}">
       <link rel="icon" type="image/png" sizes="32x32" href="{{ settings.favicon | image_url: width: 32, height: 32 }}">
