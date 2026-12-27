@@ -52,6 +52,33 @@
         window.location.href = u;
       }, true);
     </script>
+    {%- if template.name == 'product' -%}
+    {%- comment -%} Fee: open on a standard size (S) instead of Custom; Custom stays one tap away (27 Dec 2026) {%- endcomment -%}
+    <script>
+      (function () {
+        if (new URLSearchParams(window.location.search).has('variant')) return;
+        var tries = 0, touched = false;
+        document.addEventListener('pointerdown', function (e) {
+          if (e.target instanceof Element && e.target.closest('.product-detail__variant-picker, .custom-measurements-wrapper')) touched = true;
+        }, true);
+        var timer = setInterval(function () {
+          if (touched || ++tries > 100) return clearInterval(timer);
+          var picker = document.querySelector('.product-detail__variant-picker variant-radios-detail');
+          var tab = picker && picker.querySelector('.sizing-track-tab[data-track="standard"]');
+          if (!tab || !customElements.get('variant-radios-detail')) return;
+          clearInterval(timer);
+          if (tab.classList.contains('is-active')) return;
+          var radios = Array.prototype.slice.call(picker.querySelectorAll('[data-sizing-track-panel="standard"] input[type="radio"]'))
+            .filter(function (r) { return !r.disabled && !r.classList.contains('disabled'); });
+          var pick = radios.filter(function (r) { return r.value.trim().toUpperCase() === 'S'; })[0] || radios[0];
+          if (!pick) return;
+          pick.checked = true;
+          tab.click();
+          pick.dispatchEvent(new Event('change', { bubbles: true }));
+        }, 100);
+      })();
+    </script>
+    {%- endif -%}
     {%- if settings.favicon != blank -%}
       <link rel="icon" type="image/png" sizes="48x48" href="{{ settings.favicon | image_url: width: 48, height: 48 }}">
       <link rel="icon" type="image/png" sizes="32x32" href="{{ settings.favicon | image_url: width: 32, height: 32 }}">
